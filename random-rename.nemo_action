@@ -1,0 +1,9 @@
+[Nemo Action]
+Active=true
+Name=Rename to Random Name
+Comment=Rename selected files to random UUID-style names
+Exec=<random-rename.sh %F>
+Icon-Name=document-save-as
+Selection=notnone
+Extensions=any;
+Quote=double
